@@ -7,7 +7,7 @@
 -   -   [Ex3_main](https://github.com/sivanyahav/OOP-Ex3/wiki/Ex3_main)    
 -   -   [Node](https://github.com/sivanyahav/OOP-Ex3/wiki/Node)    
 -   -   [Graph](https://github.com/sivanyahav/OOP-Ex3/wiki/DiGraph)
--   -   [Graph Algo](https://github.com/sivanyahav/OOP-Ex3/wiki/Algorithms)
+-   -   [Graph Algo](https://github.com/sivanyahav/OOP-Ex3/wiki/GraphAlgo)
 
 -   Comparison algorithms:
 
