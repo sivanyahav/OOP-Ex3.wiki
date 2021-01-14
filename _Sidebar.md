@@ -11,4 +11,4 @@
 
 -   Comparison algorithms:
 
--   -   [Comparison](https://github.com/sivanyahav/OOP-Ex3/wiki/Comparison)    
+-   -   [Comparison](https://github.com/sivanyahav/OOP-Ex3/wiki/Comparision)    
