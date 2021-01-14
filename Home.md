@@ -1,13 +1,12 @@
 
 
-![enter image description here](https://github.com/sivanyahav/OOP-Ex3/blob/master/data/logo.png)
+![enter image description here](https://github.com/sivanyahav/OOP-Ex3/blob/main/data/logo.png)
 # Welcome to the OOP-Ex3 wiki!
 
 This project deals with directional weighted graph using python.
 This projects has two parts:
 
 ##  PART ONE
-
 This part is the realization of a deliberate weighted graph.
 
 The graph is implemented by 4 main sections:
