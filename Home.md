@@ -11,9 +11,9 @@ This part is the realization of a deliberate weighted graph.
 
 The graph is implemented by 4 main sections:
 
--   The  [Node](https://github.com/sivanyahav/OOP-Ex3/wiki/Node)  section which signifies a single node.
--   The  [graph](https://github.com/sivanyahav/OOP-Ex3/wiki/Graph)  section which implements and shows the graph Data structure which all nodes are based in.
--  The  [algorithms](https://github.com/sivanyahav/OOP-Ex3/wiki/Algorithms)  part of the graph including methods that allows you to:
+-   The  [Node](https://github.com/sivanyahav/OOP-Ex3.wiki.git)  section which signifies a single node.
+-   The  [graph](https://github.com/sivanyahav/OOP-Ex3.wiki.git)  section which implements and shows the graph Data structure which all nodes are based in.
+-  The  [algorithms](https://github.com/sivanyahav/OOP-Ex3.wiki.git)  part of the graph including methods that allows you to:
 	 - Save & Load
 	-  Find the shortest path
 	- Find the connected components of grapg or specific node
