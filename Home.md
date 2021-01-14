@@ -28,5 +28,5 @@ The graph is implemented by 4 main sections:
 We investigated the speed of running the algorithm depending on the work environment, computer processor and different programming languages.
 To check out comparison data click here or in the side menu bar:
 
--   [Comparison](https://github.com/sivanyahav/OOP-Ex3.wiki.git)
+-   [Comparison](https://github.com/sivanyahav/OOP-Ex3/wiki/Comparision)
 
